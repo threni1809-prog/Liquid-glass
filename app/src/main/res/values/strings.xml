@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Glass Launcher</string>
+    <string name="accessibility_service_description">Optional gesture shortcut allowing Glass Launcher to expand the notification shade on swipe-down.</string>
+</resources>

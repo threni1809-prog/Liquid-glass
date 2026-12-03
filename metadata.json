@@ -1,0 +1,6 @@
+{
+  "name": "Glass Launcher",
+  "description": "Liquid glass Android home launcher with real-time AGSL refraction, chromatic dispersion, spring physics, and customizable workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
